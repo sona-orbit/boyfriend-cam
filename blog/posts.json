@@ -1,5 +1,62 @@
 [
  {
+  "slug": "iphone-composition-app-vs-grid",
+  "date": "2026-12-01",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/boyfriend-cam/runs/2026-12-01-iphone-composition-app-vs-grid",
+  "langs": {
+   "zh-Hant": {
+    "title": "iPhone 拍照構圖 App 怎麼選：內建格線、水平儀，還是構圖提示",
+    "desc": "拍風景只想拍得正，開 iPhone 內建的格線和水平儀就夠了；拍人常切到膝蓋、不知道往哪移，才需要構圖提示 App。附比較表、設定步驟和挑 App 的 6 個問題。",
+    "hero_alt": "同一張黏土插畫的兩種畫法：左邊疊上九宮格線，右邊疊上目標圓環，圓環對在白色貴賓狗的頭上"
+   },
+   "zh-Hans": {
+    "title": "iPhone 拍照构图 App 怎么选：自带网格、水平，还是构图提示",
+    "desc": "拍风景只想拍得正，开 iPhone 自带的“网格”和“水平”就够了；拍人常切到膝盖、不知道往哪移，才需要构图提示 App。附比较表、设置步骤和挑 App 的 6 个问题。",
+    "hero_alt": "同一张黏土插画的两种画法：左边叠上九宫格，右边叠上目标圆环，圆环对在白色贵宾狗的头上"
+   },
+   "en": {
+    "title": "iPhone Photo Composition Apps: Built-In Grid, Level, or a Guidance App?",
+    "desc": "For straight landscapes, the iPhone's Grid and Level are enough. If people shots go wrong, try a composition app. Comparison table, setup steps, 6 questions.",
+    "hero_alt": "Two versions of the same clay illustration: a grid on the left and a target ring aligned with a white poodle’s head on the right"
+   },
+   "es": {
+    "title": "Composición de fotos en iPhone: ¿cuadrícula, nivel o una app?",
+    "desc": "Para enderezar paisajes, usa Cuadrícula y Nivel. Si fallan las fotos de personas, prueba una app de composición. Comparativa, pasos y 6 preguntas.",
+    "hero_alt": "Dos versiones de la misma ilustración de plastilina: una cuadrícula a la izquierda y un círculo de referencia alineado con la cabeza de un caniche blanco a la derecha"
+   },
+   "de": {
+    "title": "iPhone-Fotos gestalten: Raster, Wasserwaage oder Kompositions-App?",
+    "desc": "Für gerade Landschaften reichen Raster und Wasserwaage. Bei Fotos von Menschen können Kompositionshinweise helfen. Mit Vergleich, Anleitung und 6 Fragen.",
+    "hero_alt": "Zwei Versionen derselben Illustration aus Knete: links ein Raster, rechts ein Zielring über dem Kopf eines weißen Pudels"
+   },
+   "fr": {
+    "title": "Composition photo sur iPhone : grille, niveau ou appli ?",
+    "desc": "La Grille et le Niveau suffisent pour garder un paysage droit. Pour les photos de personnes, des conseils de cadrage peuvent aider. Comparatif et 6 questions.",
+    "hero_alt": "Deux versions de la même illustration en pâte à modeler : une grille à gauche et un cercle cible aligné avec la tête d’un caniche blanc à droite"
+   },
+   "pt-BR": {
+    "title": "Composição de fotos no iPhone: Grade, Nível ou app?",
+    "desc": "Para paisagens retas, Grade e Nível bastam. Se suas fotos de pessoas não saem como você quer, veja quando usar um app de composição.",
+    "hero_alt": "Duas versões da mesma ilustração de massinha: uma grade à esquerda e um anel de referência alinhado à cabeça de um poodle branco à direita"
+   },
+   "ja": {
+    "title": "iPhoneの写真構図アプリはどう選ぶ？内蔵グリッド・水平機能と構図ガイドを比較する6つの質問",
+    "desc": "風景をまっすぐ撮るならiPhone内蔵のグリッドと水平機能で十分です。人物の切れ方や配置に迷うなら構図ガイドが役立ちます。比較表と設定手順、選ぶ際の6つの質問を紹介します。",
+    "hero_alt": "同じ粘土風イラストに2種類のガイドを重ねた図。左はグリッド、右は白いプードルの頭に合わせたターゲットリング"
+   },
+   "ko": {
+    "title": "아이폰 사진 구도 앱 고르는 법: 격자·수준기·구도 안내와 6가지 질문",
+    "desc": "풍경을 반듯하게 찍고 싶다면 아이폰 격자와 수준기로 충분해요. 인물을 찍을 때 구도가 고민이라면 구도 안내 앱을 살펴보세요. 비교표와 설정법, 6가지 질문을 담았어요.",
+    "hero_alt": "같은 클레이 일러스트를 두 가지 방식으로 표현한 그림: 왼쪽에는 격자선을, 오른쪽에는 흰색 푸들의 머리에 맞춘 목표 원을 겹쳐 놓은 모습"
+   },
+   "th": {
+    "title": "เลือกแอปช่วยจัดองค์ประกอบภาพบน iPhone อย่างไร: เส้นตาราง ระนาบ หรือคำแนะนำ พร้อม 6 คำถามก่อนเลือก",
+    "desc": "ถ่ายวิวให้ตรง ใช้เส้นตารางกับระนาบบน iPhone ก็พอ แต่ถ่ายคนแล้วตัดตรงหัวเข่าบ่อย ลองใช้แอปช่วยจัดองค์ประกอบภาพ",
+    "hero_alt": "ภาพวาดดินปั้นภาพเดียวกันในสองแบบ: ด้านซ้ายซ้อนเส้นตารางเก้าช่อง ด้านขวาซ้อนวงกลมเป้าหมายที่ตรงกับหัวพุดเดิลสีขาว"
+   }
+  }
+ },
+ {
   "slug": "landscape-food-photo-composition-guides",
   "date": "2026-11-26",
   "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/boyfriend-cam/runs/2026-11-26-landscape-food-photo-composition-guides",
