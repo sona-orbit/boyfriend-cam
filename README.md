@@ -2,7 +2,7 @@
 
 Boyfriend Cam is an iPhone camera that tells you where to move while you take her photo. A target ring and one short hint guide your framing, it gives you a line you can say to her, and when everything lines up it says "Now". After the shot you can try other compositions and aspect ratios and save a new copy. For iPhone with iOS 17 or later.
 
-[Website](https://sona-orbit.github.io/boyfriend-cam/) · [App Store](https://apps.apple.com/app/id6834794357) · [Support](https://sona-orbit.github.io/boyfriend-cam/support/) · [Privacy](https://sona-orbit.github.io/boyfriend-cam/privacy/)
+[Website](https://sonaorbit.app/boyfriend-cam/) · [App Store](https://apps.apple.com/app/id6834794357) · [Support](https://sonaorbit.app/boyfriend-cam/support/) · [Privacy](https://sonaorbit.app/boyfriend-cam/privacy/)
 
 ## Features
 
@@ -17,14 +17,14 @@ Boyfriend Cam is an iPhone camera that tells you where to move while you take he
 
 ## Guides
 
-- [How to Compose Landscape and Food Photos on iPhone: 18 Guide Lines](https://sona-orbit.github.io/boyfriend-cam/blog/landscape-food-photo-composition-guides/)
-- [Couple Photo Poses That Don't Feel Awkward: 30 Things to Say to Her](https://sona-orbit.github.io/boyfriend-cam/blog/couple-photo-poses-not-awkward/)
-- [How to Make Legs Look Longer in Full-Body iPhone Photos](https://sona-orbit.github.io/boyfriend-cam/blog/full-body-photo-longer-legs/)
-- [Taking Photos of Your Girlfriend: 5 Common Framing Problems and How to Fix Each](https://sona-orbit.github.io/boyfriend-cam/blog/girlfriend-photo-composition-tips/)
+- [How to Compose Landscape and Food Photos on iPhone: 18 Guide Lines](https://sonaorbit.app/boyfriend-cam/blog/landscape-food-photo-composition-guides/)
+- [Couple Photo Poses That Don't Feel Awkward: 30 Things to Say to Her](https://sonaorbit.app/boyfriend-cam/blog/couple-photo-poses-not-awkward/)
+- [How to Make Legs Look Longer in Full-Body iPhone Photos](https://sonaorbit.app/boyfriend-cam/blog/full-body-photo-longer-legs/)
+- [Taking Photos of Your Girlfriend: 5 Common Framing Problems and How to Fix Each](https://sonaorbit.app/boyfriend-cam/blog/girlfriend-photo-composition-tips/)
 
 ## About this repository
 
-- Source of the Boyfriend Cam website, served by GitHub Pages at https://sona-orbit.github.io/boyfriend-cam/
+- Source of the Boyfriend Cam website, served by GitHub Pages at https://sonaorbit.app/boyfriend-cam/
 - Pages in English, 繁體中文, 简体中文, 日本語, 한국어, ไทย, Tiếng Việt, Español, Deutsch, Français and Português (Brasil).
 - Static HTML/CSS, no build step on this repository.
 - Published by Sona Orbit. Issues and pull requests are turned off.
